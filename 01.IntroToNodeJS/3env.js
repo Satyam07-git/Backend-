@@ -1,4 +1,5 @@
-// Environment Variables....It's like secret..
+// Environment Variables....It's like secrets..
+// Sensitive information,credencials,id,password etc..
 
 // command line prompt..to set..
 
@@ -21,3 +22,5 @@ if(NODE_ENV==="development"){
 } else if (NODE_ENV === "production"){
    // do some work
 }
+
+// Environment..Development, Testing, Production..
