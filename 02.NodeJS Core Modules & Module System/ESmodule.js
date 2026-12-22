@@ -65,7 +65,7 @@ const require=createRequire(import.meta.url)
 const Product=require("./product.cjs");
 Product.createProduct();
 Product.updateProduct();
-// bhu
+
 
 
 
