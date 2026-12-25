@@ -18,20 +18,30 @@ const phones = [{Title:"Apple",price:"220000"},{Title:"Samsung",price:"36000"},{
 const server = http.createServer((req,res) =>{
     // console.log("Request has arrived");
     // // console.log(req);
-    // console.log("HTTP Method",req.method)
+    console.log("HTTP Method",req.method)
     // console.log("Headers ",req.headers)
     // console.log("URL ",req.url)
 
-    let url = req.url;
+    // let url = req.url;
+    let {url , method} = req;
 
     if (url === "/") {
         res.setHeader("Content-Type", "text/html");
         res.end("<h1>Welcome to ecommerce website</h1>");
 
-    } else if (url === "/shoes") {
+    } else if (url === "/shoes" && method === "GET") {
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify(shoes));
 
+    } else if (url === "/shoes" && method === "POST") {
+
+        req.on("data" , (chunks)=>{
+            // console.log(JSON.parse(chunks.toString()));
+            shoes.push (JSON.parse(chunks.toString()));
+        })
+
+        res.setHeader("Content-Type", "application/json");
+        res.end("Shoes added");
     } else if (url === "/phones") {
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify(phones));
