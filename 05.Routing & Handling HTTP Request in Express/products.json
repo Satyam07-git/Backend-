@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "category": "Electronics",
+        "name": "Laptop",
+        "price": 55000,
+        "rating": 4.5
+    },
+    {
+        "id": 2,
+        "category": "Electronics",
+        "name": "Smartphone",
+        "price": 25000,
+        "rating": 4.3
+    },
+    {
+        "id": 3,
+        "category": "Fashion",
+        "name": "T-Shirt",
+        "price": 799,
+        "rating": 4.1
+    },
+    {
+        "id": 4,
+        "category": "Footwear",
+        "name": "Sports Shoes",
+        "price": 2999,
+        "rating": 4.6
+    },
+    {
+        "id": 5,
+        "category": "Electronics",
+        "name": "Headphones",
+        "price": 1999,
+        "rating": 4.2
+    },
+    {
+        "id": 6,
+        "category": "Accessories",
+        "name": "Smartwatch",
+        "price": 3499,
+        "rating": 4.4
+    },
+    {
+        "id": 7,
+        "category": "Fashion",
+        "name": "Jeans",
+        "price": 1499,
+        "rating": 4.0
+    },
+    {
+        "id": 8,
+        "category": "Home",
+        "name": "Table Lamp",
+        "price": 899,
+        "rating": 4.3
+    },
+    {
+        "id": 9,
+        "category": "Electronics",
+        "name": "Keyboard",
+        "price": 1299,
+        "rating": 4.5
+    },
+    {
+        "id": 10,
+        "category": "Electronics",
+        "name": "Mouse",
+        "price": 599,
+        "rating": 4.2
+    },
+    {
+        "id": 11,
+        "category": "Accessories",
+        "name": "Backpack",
+        "price": 1199,
+        "rating": 4.6
+    },
+    {
+        "id": 12,
+        "category": "Footwear",
+        "name": "Sandals",
+        "price": 699,
+        "rating": 3.9
+    },
+    {
+        "id": 13,
+        "category": "Home",
+        "name": "Table Fan",
+        "price": 1599,
+        "rating": 4.1
+    },
+    {
+        "id": 14,
+        "category": "Electronics",
+        "name": "Tablet",
+        "price": 18000,
+        "rating": 4.4
+    },
+    {
+        "id": 15,
+        "category": "Fashion",
+        "name": "Hoodie",
+        "price": 1299,
+        "rating": 4.7
+    },
+    {
+        "id": 16,
+        "category": "Accessories",
+        "name": "Sunglasses",
+        "price": 999,
+        "rating": 4.0
+    },
+    {
+        "id": 17,
+        "category": "Electronics",
+        "name": "Power Bank",
+        "price": 1499,
+        "rating": 4.3
+    },
+    {
+        "id": 18,
+        "category": "Home",
+        "name": "Coffee Maker",
+        "price": 2999,
+        "rating": 4.5
+    },
+    {
+        "id": 19,
+        "category": "Fashion",
+        "name": "Jacket",
+        "price": 2499,
+        "rating": 4.6
+    },
+    {
+        "id": 20,
+        "category": "Accessories",
+        "name": "Wallet",
+        "price": 499,
+        "rating": 4.2
+    }
+]

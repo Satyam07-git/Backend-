@@ -1,0 +1,26 @@
+How to send data to backend through request..??
+
+There are 4 ways to send data....
+
+1.Request parameter.. --> GET
+--> Dynamic value in URL..
+/students:id
+colon make it dynamic..
+we use this when something like..ye chiz to chahiye hi chaiye..iske bina nhi chlna..like id something..
+here URL is fixed..
+
+
+2.Request Query parameters.. --> GET
+--> key value pairs in URL..
+for sorting/searching..
+
+
+3.Request Body.... -->PUT,POST,PATCH..
+--> client send data  --> request --> server/backend
+--> also called payload..
+
+4.Request Headers..
+--> we can send meta data..
+like tokens..
+
+ 
